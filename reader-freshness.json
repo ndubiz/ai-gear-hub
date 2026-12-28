@@ -44,21 +44,6 @@
     "label": "Content updated",
     "contentHash": "2016a165753123f186965a4b9bc284c17614233009c32c98ed79bf23252b9559"
   },
-  "best-smart-cameras-2026.html": {
-    "date": "2026-09-08",
-    "label": "Content updated",
-    "contentHash": "42099df66fd466f7dc0df6a9bb5cda10eff9bdd4b2208493aa9acf5b0937258f"
-  },
-  "best-smart-lighting-2026.html": {
-    "date": "2026-09-08",
-    "label": "Content updated",
-    "contentHash": "7c0dd865fcc39e00b16f9b8e5ec9562580366e48a84757d0b0903da6358a96ed"
-  },
-  "best-smart-locks-2026.html": {
-    "date": "2026-09-08",
-    "label": "Content updated",
-    "contentHash": "6a029dd70969a886687e79596fba5ecadbc930d0b5932e81f0f35b2698f32eb8"
-  },
   "bluefx-ai-media-machine-review.html": {
     "date": "2026-09-08",
     "label": "Page last edited",
@@ -88,11 +73,6 @@
     "date": "2026-09-09",
     "label": "Page last edited",
     "contentHash": "aa4a2771182939cf3222d0c235a8b3881b57eeec162de2ced29232ef1bf375d7"
-  },
-  "eufy-picks.html": {
-    "date": "2026-09-01",
-    "label": "Page last edited",
-    "contentHash": "8a9536b1c0186d953f4c7686bdee0db179c0971f60fa2714e8289718aad90f79"
   },
   "eufy-security-camera-review.html": {
     "date": "2026-09-08",
@@ -128,11 +108,6 @@
     "date": "2026-09-08",
     "label": "Page last edited",
     "contentHash": "57f3541d1e85df99078b950151aae1d2ebab188922007680c135ebc5942fb845"
-  },
-  "marketplace/index.html": {
-    "date": "2026-09-01",
-    "label": "Page last edited",
-    "contentHash": "57806dc843bbb936167abd8e357326800ddffb0c405228d256f98bd7ee2cb6f8"
   },
   "meross-garage-door-opener-review.html": {
     "date": "2026-09-08",
@@ -399,11 +374,6 @@
     "label": "Content updated",
     "contentHash": "625465fa2f8474c42158439d2247a17314ace5094641c1f684f12885b190096c"
   },
-  "product-guides/insta360-link-2.html": {
-    "date": "2026-09-14",
-    "label": "Content updated",
-    "contentHash": "bdfe7ac8754b90c61b2641d9263c96e2df27a058cfc093895f960c338ce18ad8"
-  },
   "product-guides/joby-griptight-one-gorillapod.html": {
     "date": "2026-09-14",
     "label": "Content updated",
@@ -583,11 +553,6 @@
     "date": "2026-09-14",
     "label": "Content updated",
     "contentHash": "9d5c0da06785c072f72905a7895e6f44f36ce25d44aba992dbd9c28b0a6dc506"
-  },
-  "product-guides/switchbot-bot.html": {
-    "date": "2026-09-14",
-    "label": "Content updated",
-    "contentHash": "904a2701c5cd91e48a89c5d386fd36714968147b35171c13a0686d015b801e75"
   },
   "product-guides/tapo-t110-contact-sensor.html": {
     "date": "2026-09-14",
@@ -903,5 +868,10 @@
     "date": "2026-09-08",
     "label": "Page last edited",
     "contentHash": "2cc4cf098ebc1c1da1e311abd6d3e5df448ccd26da03a017c277cf8144253432"
+  },
+  "smart-home.html": {
+    "date": "2026-12-28",
+    "label": "Page last edited",
+    "contentHash": ""
   }
 }
