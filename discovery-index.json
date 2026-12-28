@@ -36,7 +36,7 @@
   },
   {
     "path": "approved-product-guides.html",
-    "title": "15 Approved Partner Product Guides — Ndubiz Market Tech",
+    "title": "15 Approved Partner Product Guides — AI Gear Hub",
     "description": "Explore 12 smart-tech products and three Search Atlas features from our saved approved partners, with narrated videos, buyer checks and affiliate links.",
     "category": "Guides & resources",
     "keywords": ""
@@ -52,27 +52,6 @@
     "path": "best-ai-tools-small-business-2026.html",
     "title": "Best AI Tools for Small Business 2026",
     "description": "A research-led 2026 guide to practical AI tools for small business: team assistants, marketing analytics, design, CRM and automation with clear best-fit guidance and limitations.",
-    "category": "Guides & resources",
-    "keywords": ""
-  },
-  {
-    "path": "best-smart-cameras-2026.html",
-    "title": "Best smart cameras for your needs in 2026",
-    "description": "Compare home-monitoring options, understand where Netvue fits, and see why a Logitech webcam serves a different job.",
-    "category": "Guides & resources",
-    "keywords": ""
-  },
-  {
-    "path": "best-smart-lighting-2026.html",
-    "title": "Best smart lighting for your room in 2026",
-    "description": "Compare Philips Hue, Govee Neon Rope Light 2 and Meross smart bulbs by room purpose, setup and compatibility.",
-    "category": "Guides & resources",
-    "keywords": ""
-  },
-  {
-    "path": "best-smart-locks-2026.html",
-    "title": "Best smart locks for your setup in 2026",
-    "description": "Compare Wyze Lock Bolt and SwitchBot Lock Ultra by installation, everyday access and the accessories your setup needs.",
     "category": "Guides & resources",
     "keywords": ""
   },
@@ -108,13 +87,6 @@
     "path": "editorial-standards.html",
     "title": "How we choose and update our guides",
     "description": "How AI Gear Hub uses research, editorial badges, update dates and affiliate disclosures to help you compare products.",
-    "category": "Guides & resources",
-    "keywords": ""
-  },
-  {
-    "path": "eufy-picks.html",
-    "title": "eufy AI Security Picks 2026",
-    "description": "Two eufy AI security cameras worth comparing in 2026: eufyCam S3 Pro and Video Doorbell E340.",
     "category": "Guides & resources",
     "keywords": ""
   },
@@ -679,13 +651,6 @@
     "keywords": "freeing desk space with two monitors"
   },
   {
-    "path": "product-guides/insta360-link-2.html",
-    "title": "Insta360 Link 2",
-    "description": "An independent buying guide to Insta360 Link 2: best uses, strengths, limitations, and Amazon shopping links.",
-    "category": "Video and Streaming",
-    "keywords": "AI-tracked presentations and desk video"
-  },
-  {
     "path": "product-guides/joby-griptight-one-gorillapod.html",
     "title": "Joby GripTight ONE GorillaPod",
     "description": "An independent buying guide to Joby GripTight ONE GorillaPod: best uses, strengths, limitations, and Amazon shopping links.",
@@ -936,13 +901,6 @@
     "description": "An independent buying guide to Spigen Tough Armor Phone Case: best uses, strengths, limitations, and Amazon shopping links.",
     "category": "Mobile Accessories",
     "keywords": "protective everyday phone coverage"
-  },
-  {
-    "path": "product-guides/switchbot-bot.html",
-    "title": "SwitchBot Bot",
-    "description": "An independent buying guide to SwitchBot Bot: best uses, strengths, limitations, and Amazon shopping links.",
-    "category": "Smart Home",
-    "keywords": "adding remote control to a physical switch"
   },
   {
     "path": "product-guides/tapo-t110-contact-sensor.html",
@@ -1384,5 +1342,12 @@
     "description": "An honest look at AI-powered real-time translation earbuds — accuracy, latency, offline use, and who should actually buy a pair.",
     "category": "Review / buying guide",
     "keywords": "See the full guide for the intended use."
+  },
+  {
+    "path": "smart-home.html",
+    "title": "Smart Home Guides",
+    "description": "Every AI Gear Hub smart home guide in one place: cameras, doorbells, locks, lighting, plugs, sensors, voice assistants and cleaning robots.",
+    "category": "Guides & resources",
+    "keywords": "smart home hub cameras locks lighting sensors eufy meross tapo anthbot"
   }
 ]
