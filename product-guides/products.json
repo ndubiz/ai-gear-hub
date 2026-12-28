@@ -75,21 +75,6 @@
     ]
   },
   {
-    "name": "SwitchBot Bot",
-    "slug": "switchbot-bot",
-    "category": "Smart Home",
-    "best_for": "adding remote control to a physical switch",
-    "strengths": [
-      "retrofit design",
-      "simple app control",
-      "automation options"
-    ],
-    "cautions": [
-      "needs suitable switch surface",
-      "hub needed for remote features"
-    ]
-  },
-  {
     "name": "Aqara Temperature and Humidity Sensor",
     "slug": "aqara-temperature-and-humidity-sensor",
     "category": "Smart Home",
@@ -492,21 +477,6 @@
     "cautions": [
       "no built-in microphone focus",
       "needs good lighting"
-    ]
-  },
-  {
-    "name": "Insta360 Link 2",
-    "slug": "insta360-link-2",
-    "category": "Video and Streaming",
-    "best_for": "AI-tracked presentations and desk video",
-    "strengths": [
-      "motorized tracking",
-      "gesture controls",
-      "high-resolution capture"
-    ],
-    "cautions": [
-      "moving parts add cost",
-      "software setup"
     ]
   },
   {
